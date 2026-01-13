@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		*{
+			padding: 0px;
+			margin: 0px;
+			box-sizing: border-box;
+		}
+
+.box{
+	height:500px;
+	width: 500px;
+	border:3px solid black;
+/*	position: relative;*/
+}
+.boxes{
+	height: 100px;
+	width: 100px;
+	border:2px solid red;
+}
+.first{
+	background: green;
+	position: absolute;
+	top: 0px;
+	right:0px;
+
+}
+.second{
+	background: darkblue;
+	position: absolute;
+	bottom: 0px;
+	right: 0px;
+
+}
+.third{
+	background: yellow;
+}
+.fourth{
+	background: black;
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+}
+
+.center{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+
+}
+
+
+	</style>
+</head>
+<body>
+
+<!-- position -->
+
+<div class="box">
+
+<div class="boxes first"></div>
+<div class="boxes second"></div>
+<div class="boxes third"></div>
+<div class="boxes fourth"></div>
+<div class="boxes center"></div>
+
+
+
+</div>
+
+
+
+</body>
+</html>

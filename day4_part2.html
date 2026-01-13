@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		
+		*{
+			padding: 0px;
+			margin: 0px;
+			box-sizing: border-box;
+		}
+.hero-section{
+    height: 100vh;
+    width: 100vw;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)),url("top.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+.content{
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform:translate(-50%,-50%);
+	color:white;
+	text-align: center;
+}
+.content h1{
+	font-size: 34px;
+	text-align: center;
+	text-transform: uppercase;
+	text-shadow: 2px 2px #ff6a00;
+	text-decoration: underline;
+	margin-bottom: 10px;
+}
+.content p{
+	margin-bottom: 10px;
+}
+button{
+	color:white;
+	background: red;
+	padding: 10px 30px;
+	text-transform: capitalize;
+	border-radius: 10px;
+	box-shadow: 3px 3px darkblue;
+	cursor: pointer;
+/*	help pointer*/
+
+}
+/*form designation part*/
+
+.main-tag{
+	display: flex;
+	justify-content: space-between;
+	padding: 40px 30px;
+	background: lightgrey;
+}
+
+
+form{
+	border:2px solid black;
+	padding: 50px 20px;
+	background: darkblue;
+}
+input{
+	width: 100%;
+	padding: 10px;
+	border:2px solid black;
+	margin-bottom: 30px;
+}
+label{
+	color:white;
+	font-size: 19px;
+	text-transform: capitalize;
+}
+input[type="submit"]
+{
+	color:white;
+	background: red;
+	border-radius: 3px;
+	border:1px solid white;
+
+}
+
+.about{
+	display: flex;
+	justify-content: space-between;
+	padding: 20px 120px;
+
+}
+.text-section{
+	padding: 0px 20px;
+}
+
+.text-section h2{
+	font-size: 34px;
+	text-align: center;
+	text-transform: uppercase;
+	text-shadow: 2px 2px #ff6a00;
+	text-decoration: underline;
+	margin-bottom: 10px;
+
+}
+
+footer{
+	display: flex;
+	justify-content: space-around;
+	padding: 60px 0px;
+	background: black;
+}
+a{
+	color:white;
+}
+
+
+	</style>
+</head>
+<body>
+
+<div class="hero-section">
+	
+<div class="content">
+<h1>Gyan Mandir Vidhay Griha  ? </h1>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<button>read more</button>
+<button>send you cv</button>
+</div>
+</div>
+
+
+<div class="main-tag">
+
+
+	<form>
+		<!-- firstname , last name , email , choose gender , password and confirm password -->
+<div>
+<label for="name">First Name</label>
+<input type="text" id="name">
+
+<label for="name">Last Name</label>
+<input type="text" id="name">
+</div>
+
+<div>
+<label>Email</label>
+<input type="email">
+</div>
+
+<div>
+<label for="name">Password</label>
+<input type="password" id="name">
+
+<label for="name">Confirm password</label>
+<input type="password" id="name">
+</div>
+<input type="submit" value="Submi Form">
+
+	</form>
+
+
+<div class="google-map">
+	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3516.174295324682!2d82.68650087528431!3d28.20201667590265!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3997c58f7e71afdf%3A0x4bb0da1e5e1f7dd5!2sGYAN%20MANDIR%20VIDHYA%20GRIHA%20KHUNGRI%20Pvt.Ltd.!5e0!3m2!1sen!2snp!4v1768317964404!5m2!1sen!2snp" width="700" height="650" style="border:2px solid black" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+</div>
+
+<!-- our services -->
+
+<div class="about">
+
+<div class="text-section">
+	<h2>Shantaraj Bista <small>(President)</small></h2>
+	<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+	tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+	quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+	consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+	cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+	proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+	tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+	quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+	consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+	cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+	proident, sunt in culpa qui officia deserunt mollit anim id est laborum.	</p>
+</div>
+
+<div class="image-section">
+	<img src="principal.png">
+</div>
+
+</div>
+
+
+
+
+
+<div class="about">
+
+<div class="image-section">
+	<img src="principal.png">
+</div>
+
+
+<div class="text-section">
+	<h2>Shantaraj Bista<small>(Principal)</small></h2>
+	<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+	tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+	quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+	consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+	cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+	proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+	tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+	quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+	consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+	cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+	proident, sunt in culpa qui officia deserunt mollit anim id est laborum.	</p>
+</div>
+</div>
+
+
+<footer>
+	
+<div>
+	<li><a href="#">Visit our function </a></li>
+	<li><a href="#">Our services </a></li>
+	<li><a href="#">Our staff </a></li>
+	<li><a href="#">Sport weeks </a></li>
+	<li><a href="#">Farewall program  </a></li>
+	<li><a href="#">Our location  </a></li>
+</div>
+
+
+<div>
+	<li><a href="#">Visit our function </a></li>
+	<li><a href="#">Our services </a></li>
+	<li><a href="#">Our staff </a></li>
+	<li><a href="#">Sport weeks </a></li>
+	<li><a href="#">Farewall program  </a></li>
+	<li><a href="#">Our location  </a></li>
+</div>
+
+<div>
+	<li><a href="#">Visit our function </a></li>
+	<li><a href="#">Our services </a></li>
+	<li><a href="#">Our staff </a></li>
+	<li><a href="#">Sport weeks </a></li>
+	<li><a href="#">Farewall program  </a></li>
+	<li><a href="#">Our location  </a></li>
+</div>
+
+
+<div>
+	<li><a href="#">Visit our function </a></li>
+	<li><a href="#">Our services </a></li>
+	<li><a href="#">Our staff </a></li>
+	<li><a href="#">Sport weeks </a></li>
+	<li><a href="#">Farewall program  </a></li>
+	<li><a href="#">Our location  </a></li>
+</div>
+
+
+<div>
+	<li><a href="#">Visit our function </a></li>
+	<li><a href="#">Our services </a></li>
+	<li><a href="#">Our staff </a></li>
+	<li><a href="#">Sport weeks </a></li>
+	<li><a href="#">Farewall program  </a></li>
+	<li><a href="#">Our location  </a></li>
+</div>
+
+
+<div>
+	<li><a href="#">Visit our function </a></li>
+	<li><a href="#">Our services </a></li>
+	<li><a href="#">Our staff </a></li>
+	<li><a href="#">Sport weeks </a></li>
+	<li><a href="#">Farewall program  </a></li>
+	<li><a href="#">Our location  </a></li>
+</div>
+
+
+
+</footer>
+
+
+
+
+</body>
+</html>
